@@ -1,0 +1,54 @@
+.
+├── locators
+│   ├── ads.py
+│   ├── auth.py
+│   ├── common.py
+│   ├── __init__.py
+│   └── __pycache__
+│       ├── ads.cpython-311.pyc
+│       ├── auth.cpython-311.pyc
+│       ├── common.cpython-311.pyc
+│       └── __init__.cpython-311.pyc
+├── login_debug.png
+├── pages
+│   ├── auth_page.py
+│   ├── base_page.py
+│   ├── create_ad_page.py
+│   ├── __init__.py
+│   ├── main_page.py
+│   ├── profile_page.py
+│   └── __pycache__
+│       ├── auth_page.cpython-311.pyc
+│       ├── base_page.cpython-311.pyc
+│       ├── create_ad_page.cpython-311.pyc
+│       ├── __init__.cpython-311.pyc
+│       ├── main_page.cpython-311.pyc
+│       └── profile_page.cpython-311.pyc
+├── pytest.ini
+├── README.md
+├── requirements.txt
+├── TaskDescription.md
+├── tests
+│   ├── conftest.py
+│   ├── __pycache__
+│   │   ├── conftest.cpython-311-pytest-8.4.1.pyc
+│   │   ├── conftest.cpython-311-pytest-9.0.3.pyc
+│   │   ├── test_create_ad.cpython-311-pytest-8.4.1.pyc
+│   │   ├── test_login.cpython-311-pytest-8.4.1.pyc
+│   │   ├── test_logout.cpython-311-pytest-8.4.1.pyc
+│   │   ├── test_logout.cpython-311-pytest-9.0.3.pyc
+│   │   ├── test_registration.cpython-311-pytest-8.4.1.pyc
+│   │   └── test_registration.cpython-311-pytest-9.0.3.pyc
+│   ├── test_create_ad.py
+│   ├── test_login.py
+│   ├── test_logout.py
+│   └── test_registration.py
+├── tree.txt
+└── utils
+    ├── email.py
+    ├── __init__.py
+    └── __pycache__
+        ├── email.cpython-311.pyc
+        └── __init__.cpython-311.pyc
+
+9 directories, 43 files
